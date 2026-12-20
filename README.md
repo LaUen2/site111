@@ -1,3 +1,3 @@
 <html>
-  <h1> МGBGBGBGBGGEGEGEG</h1>
+  <h1> Мой сайт</h1>
 </html>
